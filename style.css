@@ -1,0 +1,22 @@
+body {
+    background: lightgray;
+}
+
+h1 {
+    text-align: center;
+    text-decoration: underline;
+    color: blue;
+}
+
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.card {
+    background: white;
+    border: 2px solid blue;
+    padding: 16px;
+    border-radius: 8px;
+}
